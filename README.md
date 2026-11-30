@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Henry 
 
-<!--
-**Henry-122/Henry-122** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Medical Radiography student at the University of Nigeria, turning healthcare data into insights.
 
-Here are some ideas to get you started:
+## Skills
+Excel | SQL | Power BI | Python (learning)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📊 Featured Project
+**[Telco Customer Churn Analysis](https://github.com/Henry-122/telco-customer-churn-analysis)**: customer churn analysis using SQL and Power BI.
+
+## Interests
+Data analytics, AI, and medical imaging in healthcare.
+
+## Let's Connect
+I'm open to data analytics internships and entry-level roles.
+
+-  [LinkedIn](https://www.linkedin.com/in/henryugwuanyi/)
+-  ugwuanyihenry122@gmail.com
